@@ -1,0 +1,104 @@
+.header {
+    width: 100%;
+    background-color: #f8f2ef;
+    border-bottom: 1px solid #e9ded9;
+    padding: 18px 5%;
+}
+
+.header-container {
+    max-width: 1440px;
+    margin: 0 auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+}
+
+.logo {
+    display: flex;
+    flex-direction: column;
+    text-decoration: none;
+    color: #3b2027;
+    min-width: 150px;
+}
+
+.logo-name {
+    font-family: Georgia, serif;
+    font-size: 27px;
+    letter-spacing: 2px;
+    font-weight: bold;
+}
+
+.logo-subtitle {
+    font-size: 9px;
+    letter-spacing: 2px;
+    margin-top: 3px;
+}
+
+.navigation {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.navigation a {
+    text-decoration: none;
+    color: #49383a;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+.navigation a:hover {
+    color: #a65d76;
+}
+
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    color: #49383a;
+}
+
+.header-actions svg {
+    cursor: pointer;
+}
+
+.book-button {
+    background-color: #48252f;
+    color: white;
+    padding: 13px 22px;
+    text-decoration: none;
+    font-size: 12px;
+    letter-spacing: 0.5px;
+    transition: background 0.3s;
+}
+
+.book-button:hover {
+    background-color: #a65d76;
+}
+
+@media (max-width: 900px) {
+    .navigation {
+        gap: 15px;
+    }
+
+    .header-actions svg {
+        display: none;
+    }
+}
+
+@media (max-width: 650px) {
+    .header-container {
+        flex-wrap: wrap;
+    }
+
+    .navigation {
+        order: 3;
+        width: 100%;
+        justify-content: space-between;
+    }
+
+    .logo-name {
+        font-size: 22px;
+    }
+}

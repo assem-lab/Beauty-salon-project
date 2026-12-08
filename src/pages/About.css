@@ -1,0 +1,203 @@
+.about-banner {
+    text-align: center;
+    background: #f0e2dc;
+    padding: 75px 20px;
+}
+
+.about-banner span,
+.about-text>span {
+    color: #a66b78;
+    font-size: 11px;
+    letter-spacing: 2.5px;
+}
+
+.about-banner h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: 50px;
+    font-weight: 500;
+    color: #492630;
+    margin: 15px 0;
+}
+
+.about-banner p {
+    color: #806d6d;
+    font-size: 14px;
+}
+
+.about-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 65px;
+    align-items: center;
+}
+
+.about-image {
+    height: 450px;
+    overflow: hidden;
+}
+
+.about-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.about-text h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 39px;
+    font-weight: 500;
+    line-height: 1.3;
+    color: #492630;
+    margin: 18px 0;
+}
+
+.about-text p {
+    color: #887674;
+    font-size: 13px;
+    line-height: 1.9;
+    margin-bottom: 15px;
+}
+
+.about-button {
+    display: inline-block;
+    background: #492630;
+    color: white;
+    text-decoration: none;
+    padding: 14px 23px;
+    font-size: 12px;
+    margin-top: 12px;
+}
+
+.about-values {
+    background: #f2e8e3;
+    padding: 70px 0;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 35px;
+    text-align: center;
+}
+
+.values-grid>div {
+    padding: 25px;
+}
+
+.values-grid span {
+    color: #a66b78;
+    font-family: 'Playfair Display', serif;
+    font-size: 30px;
+}
+
+.values-grid h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 23px;
+    font-weight: 500;
+    margin: 12px 0;
+    color: #492630;
+}
+
+.values-grid p {
+    color: #887674;
+    font-size: 13px;
+    line-height: 1.8;
+}
+
+.contact-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.contact-card {
+    background: #f3e9e4;
+    padding: 30px 15px;
+    text-align: center;
+}
+
+.contact-card svg {
+    color: #a66b78;
+    margin-bottom: 15px;
+}
+
+.contact-card h3 {
+    font-family: 'Playfair Display', serif;
+    font-size: 19px;
+    font-weight: 500;
+    margin-bottom: 10px;
+    color: #492630;
+}
+
+.contact-card p {
+    color: #887674;
+    font-size: 12px;
+}
+
+.social-contact {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 10px;
+    margin-top: 35px;
+    color: #986775;
+    font-size: 13px;
+}
+
+.about-cta {
+    text-align: center;
+    padding: 65px 20px;
+    background: #e9d8d2;
+}
+
+.about-cta h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 36px;
+    font-weight: 500;
+    color: #492630;
+}
+
+.about-cta p {
+    color: #806d6d;
+    font-size: 13px;
+    margin: 15px 0 25px;
+}
+
+.about-cta a {
+    display: inline-block;
+    background: #492630;
+    color: white;
+    text-decoration: none;
+    padding: 15px 25px;
+    font-size: 12px;
+}
+
+@media (max-width: 800px) {
+    .about-intro {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .contact-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 550px) {
+    .values-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .contact-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .about-banner h1 {
+        font-size: 38px;
+    }
+
+    .about-image {
+        height: 300px;
+    }
+}
